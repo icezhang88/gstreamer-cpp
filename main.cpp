@@ -310,7 +310,7 @@ int main(int argc, char *argv[]) {
 
     // 创建推流管道
     pipeline = create_streaming_pipeline(
-        "rtmp://81.70.252.95:1935/live/livestream",
+        "rtmp://icezhang.com:1935/live/livestream",
         640, 480,  // 视频分辨率
         1000,      // 视频比特率 (kbps)
         128        // 音频比特率 (kbps)
